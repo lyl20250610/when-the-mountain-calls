@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls - an ASCII roguelike</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="layout">
+  <section class="board">
+    <div id="strip" class="strip"></div>
+    <pre id="map" aria-label="ASCII map of the mountain pass"></pre>
+    <div class="seed-row">
+      <label for="seed-input">Seed</label>
+      <input id="seed-input" type="text" size="18">
+      <button id="new-run" type="button">Start this seed</button>
+      <button id="random-run" type="button">Random seed</button>
+      <span>Same seed = same pass, same quest, same true clue.</span>
+    </div>
+  </section>
+  <aside id="panel" class="panel"></aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
